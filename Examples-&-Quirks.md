@@ -1,8 +1,12 @@
+*Prerequisites*
+
+	var _try = c24w.try;
+
 ## Normal behaviour
 
 ### Catching explicitly
 
-	c24w.try(function () {
+	_try(function () {
 		throw new Error('error message');
 	})
 	.catch(String, function (e) {
@@ -20,7 +24,7 @@
 
 ### Catching implicitly
 
-	c24w.try(function () {
+	_try(function () {
 		throw new Error('error message');
 	})
 	.catch(Number, function (e) {
@@ -61,7 +65,7 @@ Note: catching Object _doesn't_ catch the String.
 
 Note: catching Object _does_ catch the String.
 
-	c24w.try(function () {
+	_try(function () {
 		throw new String('a string error');
 	})
 	.catch(Object, function (e) {
@@ -80,7 +84,7 @@ Due to the implementation, any thrown error is consumed.  If no catches are defi
 
 In the following code, the Error is silently consumed and not re-thrown.
 
-	c24w.try(function () {
+	_try(function () {
 		throw new Error('error message');
 	})
 	.catch(String, function (e) {
@@ -89,7 +93,7 @@ In the following code, the Error is silently consumed and not re-thrown.
 
 Whereas in the following code, the Error is re-thrown and remains uncaught.
 
-	c24w.try(function () {
+	_try(function () {
 		throw new Error('error message');
 	})
 	.catch(String, function (e) {

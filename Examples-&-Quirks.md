@@ -1,4 +1,4 @@
-*Prerequisites*
+*Setup*
 
 	var _try = c24w.try;
 

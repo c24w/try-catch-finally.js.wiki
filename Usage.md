@@ -1,6 +1,7 @@
 	c24w.try( Function tryBlock )
 		[ .catch( [ Object error, ] Function catchCallback ) ]*
-		[ .finally( Function finallyCallback ) ];
+		[ .finally( Function finallyCallback ) ]?
+	;
   
 `Function` `tryBlock` - code to execute inside the try block.
 

@@ -31,7 +31,7 @@ _finallyFunc_ → `.finally( Function finallyCallback )`
 _Plain Engl-ish_ Definition
 ============================
 
-`c24w.try` takes a function as its argument, containing the code to execute which may throw errors (the try block).
+`c24w.try` takes a function as its argument, containing the code to execute, which may throw errors (the try block).
 
 `.catch` can be fluently chained to this, zero or more times, taking one or two arguments:
 * a constructor function or a string, identifying the type of error to be caught (optional); and/or

@@ -18,7 +18,7 @@
 
 `c24w.try``func``;`
 
-`func` → `catchFunc` | `finallyFunc` | _empty_
+`func` → `catchFunc` | `finallyFunc` | ε
 
 `catchFunc` → `.catch( [ Object error, ] Function catchCallback )` `func`
 

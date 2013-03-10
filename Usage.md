@@ -35,7 +35,7 @@ Plain English
 
 `.catch` can be fluently chained to this, zero or more times, taking one or two arguments:
 * a constructor function or a string, identifying the type of error to be caught (optional); and/or
-* a callback function which receives the first error caught (if any) as its only argument.  The error will correspond to the type of the first argument (bearing in mind any [quirks](./wiki/Examples-&-Quirks))
+* a callback function which receives the first error caught (if any) as its only argument.  The error will correspond to the type of the first argument (bearing in mind any [quirks](./Examples-&-Quirks))
 
 
 Notes

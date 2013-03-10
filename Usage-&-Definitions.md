@@ -49,7 +49,7 @@ _Plain Engl-ish_ Definition
 * a constructor function or a string, identifying the type of error to be caught (optional); and/or
 * a callback function which receives the first error caught (if any) as its only argument.  If the first argument exists: the error will be of this type (bearing in mind any [quirks](./Examples-&-Quirks)); otherwise, the error will be of any type.
 
-**finally*
+**finally**
 
 `.finally` can be fluently chained to the try or catch, zero or one times.  It takes a function as its argument, containing the code to execute regardless of the outcome of the try or any catches (finally block).  Nothing can be chained to the finally.
 

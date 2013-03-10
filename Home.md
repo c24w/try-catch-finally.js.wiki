@@ -1,2 +1,2 @@
-* [Usage](./Usage)
-* [Examples & Quirks](./Examples-&-Quirks)
+* [Usage](Usage)
+* [Examples & Quirks](Examples-&-Quirks)

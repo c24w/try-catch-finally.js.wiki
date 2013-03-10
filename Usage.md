@@ -21,11 +21,11 @@ _Grammar-ish_ Definition
 
 `c24w.try` _chainable_ `;`
 
-_chainable_ → _catch_ | _finally_ | ε
+_chainable_ &rarr; _catch_ | _finally_ | ε
 
-_catch_ → `.catch( [ Object error, ] Function catchCallback )` _chainable_
+_catch_ &rarr; `.catch( [ Object error, ] Function catchCallback )` _chainable_
 
-_finally_ → `.finally( Function finallyCallback )`
+_finally_ &rarr; `.finally( Function finallyCallback )`
 
 
 _Plain Engl-ish_ Definition

@@ -1,5 +1,5 @@
 ---
-`try`, `catch`, `finally` Pattern
+`try``catch``finally` Pattern
 =================================
 
 * `try` - code that could throw an exception.

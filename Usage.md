@@ -16,13 +16,13 @@
 
 # _Grammary_ Definition
 
-`c24w.try``func``;`
+`c24w.try` _func_ `;`
 
-`func` → `catchFunc` | `finallyFunc` | ε
+_func_ → _catchFunc_ | _finallyFunc_ | ε
 
-`catchFunc` → `.catch( [ Object error, ] Function catchCallback )` `func`
+_catchFunc_ → `.catch( [ Object error, ] Function catchCallback )` _func_
 
-`finallyFunc` → `.finally( Function finallyCallback )`
+_finallyFunc_ → `.finally( Function finallyCallback )`
 
 ---
 

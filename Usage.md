@@ -1,5 +1,5 @@
 ---
-_Regexy_ Definition
+_Regex-ish_ Definition
 ===================
 
 	c24w.try( Function tryBlock )
@@ -16,8 +16,8 @@ _Regexy_ Definition
 `Function` `finallyCallback` - always executed after the try/catch, irrespective of any handled exceptions.
 
 
-_Grammary_ Definition
-=====================
+_Grammar-ish_ Definition
+========================
 
 `c24w.try` _func_ `;`
 
@@ -28,14 +28,14 @@ _catchFunc_ → `.catch( [ Object error, ] Function catchCallback )` _func_
 _finallyFunc_ → `.finally( Function finallyCallback )`
 
 
-Plain English
-=============
+_Plain Engl-ish_ Definition
+============================
 
 `c24w.try` takes a function as its argument, containing the code to execute which may throw errors (the try block).
 
 `.catch` can be fluently chained to this, zero or more times, taking one or two arguments:
 * a constructor function or a string, identifying the type of error to be caught (optional); and/or
-* a callback function which receives the first error caught (if any) as its only argument.  The error will correspond to the type of the first argument (bearing in mind any [quirks](./Examples-&-Quirks))
+* a callback function which receives the first error caught (if any) as its only argument.  If the first argument exists: the error will be of this type (bearing in mind any [quirks](./Examples-&-Quirks)); otherwise, the error will be of any type.
 
 
 Notes

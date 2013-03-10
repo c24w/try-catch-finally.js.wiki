@@ -1,5 +1,6 @@
 ---
-# _Regexy_ Definition
+_Regexy_ Definition
+===================
 
 	c24w.try( Function tryBlock )
 		[ .catch( [ Object error, ] Function catchCallback ) ]*
@@ -14,7 +15,9 @@
 
 `Function` `finallyCallback` - always executed after the try/catch, irrespective of any handled exceptions.
 
-# _Grammary_ Definition
+
+_Grammary_ Definition
+=====================
 
 `c24w.try` _func_ `;`
 
@@ -24,6 +27,16 @@ _catchFunc_ → `.catch( [ Object error, ] Function catchCallback )` _func_
 
 _finallyFunc_ → `.finally( Function finallyCallback )`
 
----
 
-Note: as with normal try/catch behaviour, the most specific error to be caught must appear first.
+Plain English
+=============
+
+`c24w.try` takes a function as its argument, containing the code to execute which may throw errors (the try block).
+
+`.catch` can be then fluently chained to this, zero or more times.
+
+
+Note
+====
+
+* as per normal try/catch behaviour, the most specific error to be caught must appear first.

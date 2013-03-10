@@ -31,11 +31,19 @@ _finally_ → `.finally( Function finallyCallback )`
 _Plain Engl-ish_ Definition
 ============================
 
-`c24w.try` takes a function as its argument, containing the code to execute, which may throw errors (the try block).
+**try**
 
-`.catch` can be fluently chained to this, zero or more times, taking one or two arguments:
+`c24w.try` takes a function as its argument, containing the code to execute which may throw errors (the try block).  This argument function receives no arguments when called.
+
+**catch**
+
+`.catch` can be fluently chained to the try, zero or more times, taking one or two arguments:
 * a constructor function or a string, identifying the type of error to be caught (optional); and/or
 * a callback function which receives the first error caught (if any) as its only argument.  If the first argument exists: the error will be of this type (bearing in mind any [quirks](./Examples-&-Quirks)); otherwise, the error will be of any type.
+
+**finally*
+
+`.finally` can be fluently chained to the try or catch, zero or one times.  It takes a function as its argument, containing the code to execute regardless of the outcome of the try or any catches (finally block).  Nothing can be chained to the finally.
 
 
 Notes

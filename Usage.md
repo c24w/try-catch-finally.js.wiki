@@ -19,13 +19,13 @@ _Regex-ish_ Definition
 _Grammar-ish_ Definition
 ========================
 
-`c24w.try` _func_ `;`
+`c24w.try` _chainable_ `;`
 
-_func_ → _catchFunc_ | _finallyFunc_ | ε
+_chainable_ → _catch_ | _finally_ | ε
 
-_catchFunc_ → `.catch( [ Object error, ] Function catchCallback )` _func_
+_catch_ → `.catch( [ Object error, ] Function catchCallback )` _chainable_
 
-_finallyFunc_ → `.finally( Function finallyCallback )`
+_finally_ → `.finally( Function finallyCallback )`
 
 
 _Plain Engl-ish_ Definition

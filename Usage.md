@@ -7,13 +7,13 @@ _Regex-ish_ Definition
 		[ .finally( Function finallyCallback ) ]?
 	;
 
-`Function` `tryBlock` - code to execute inside the try block.
+`Function` _tryBlock_ - code to execute inside the try block.
 
-`Object` `error` - error to catch; catches all errors if not defined.
+`Object` _error_ - error to catch; catches all errors if not defined.
 
-`Function` `catchCallback` - executed if the defined error (if any) is caught, with the caught error as the only argument.
+`Function` _catchCallback_ - executed if the defined error (if any) is caught, with the caught error as the only argument.
 
-`Function` `finallyCallback` - always executed after the try/catch, irrespective of any handled exceptions.
+`Function` _finallyCallback_ - always executed after the try/catch, irrespective of any handled exceptions.
 
 
 _Grammar-ish_ Definition

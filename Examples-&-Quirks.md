@@ -2,9 +2,11 @@
 
 	var _try = c24w.try;
 
-## Normal behaviour
+Normal behaviour
+================
 
-### Catching explicitly
+Catching explicitly
+-------------------
 
 	_try(function () {
 		throw new Error('error message');
@@ -22,7 +24,8 @@
 		console.log('Error was caught explicitly');
 	});
 
-### Catching implicitly
+Catching implicitly
+-------------------
 
 	_try(function () {
 		throw new Error('error message');
@@ -40,11 +43,13 @@
 		console.log('Error was caught implicitly');
 	});
 
-## Quirks
+Quirks
+======
 
-### Throwing / catching primitives
+Throwing / catching primitives
+------------------------------
 
-##### Literally declared primitives
+### Literally declared primitives
 
 Note: catching Object _doesn't_ catch the String.
 
@@ -61,7 +66,7 @@ Note: catching Object _doesn't_ catch the String.
 		console.log('Literal String was caught by String catch');
 	});
 
-##### Constructed primitives
+### Constructed primitives
 
 Note: catching Object _does_ catch the String.
 
@@ -78,7 +83,8 @@ Note: catching Object _does_ catch the String.
 		console.log('Constructed String was caught by Object catch');
 	});
 
-### All errors are consumed
+All errors are consumed
+-----------------------
 
 Due to the implementation, any thrown error is consumed.  If no catches are defined or correspond to the thrown error, the error will remain silently consumed, unless a _finally_ is used, causing it to be re-thrown and uncaught.
 

@@ -1,6 +1,6 @@
 *Setup*
 
-	var _try = c24w.try;
+	require(['try-catch-finally'], function (_try) { /* access _try */ } );
 
 Normal behaviour
 ================

@@ -2,14 +2,23 @@
 _Regex-ish_ Definition
 ======================
 
-	c24w.try( Function tryBlock )
-		[ .catch( [ Object error, ] Function catchCallback ) ]*
-		[ .finally( Function finallyCallback ) ]?
+`*` - preceding _token_ can exist zero or more times.
+
+`?` - preceding _token_ is optional.
+
+	c24w.try(tryBlock)
+		.catch(error?, catchCallback)*
+		.finally(finallyCallback)?
 	;
 
-`Function` _tryBlock_ - code to execute inside the try block.
+_tryBlock_ &rarr; `Function`.
 
-`Object` _error_ - error to catch; catches all errors if not defined.
+_error_ (optional)
+* if not defined - catch indiscriminately.
+* if defined - catch by (in order of precedence):
+ * `Object` _value_ - error; or
+ * `String` _name_ - error constructor name; or
+ * `Function` - any ancestral constructor of error.
 
 `Function` _catchCallback_ - executed if the defined error (if any) is caught, with the caught error as the only argument.
 
@@ -38,8 +47,11 @@ _Plain Engl-ish_ Definition
 **catch**
 
 `.catch` can be fluently chained to the try, zero or more times, taking one or two arguments:
-* a constructor function or a string, identifying the type of error to be caught (optional); and/or
-* a callback function which receives the first error caught (if any) as its only argument.  If the first argument exists: the error will be of this type (bearing in mind any [quirks](./Examples-&-Quirks)); otherwise, the error will be of any type.
+* first argument (optional) - value (object), name (string) or constructor (function), identifying the error to catch; and/or
+* second argument - a callback function which receives the caught error as its argument, only executed if the first argument:
+ * is defined and corresponds to the error; or
+ * is not defined
+(bearing in mind any [quirks](./Examples-&-Quirks)).
 
 **finally**
 

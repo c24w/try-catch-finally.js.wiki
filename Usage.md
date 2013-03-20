@@ -1,3 +1,17 @@
+---
+Fluent Chaining
+===============
+
+`c24w.try(...)` _chainable_ `;`
+
+_chainable_ &rarr; _catch_ | _finally_ | ε
+
+_catch_ &rarr; `.catch(...)` _chainable_
+
+_finally_ &rarr; `.finally(...)`
+
+
+
 Definitions
 ===========
 
@@ -32,42 +46,14 @@ Bear in mind any [quirks](./Examples-&-Quirks).
 
 __finally__
 
-.finally ( _doAfter_ )
+.finally ( _doLast_ )
 
-* function to execute after all try/catch behaviour, irrespective of any outcomes.
-
-
-
-_error_ (optional)
-* if not defined - catch indiscriminately.
-* if defined - catch by (in order of precedence):
- * `Object` _value_ - error; or
- * `String` _name_ - error constructor name; or
- * `Function` - any ancestral constructor of error.
-
-`Function` _catchCallback_ - executed if the defined error (if any) is caught, with the caught error as the only argument.
-
-`Function` _finallyCallback_ - always executed after the try/catch, irrespective of any handled exceptions.
+* _doLast_ - function to execute after all try/catch behaviour.
 
 
-
-**finally**
-
-`.finally` can be fluently chained to the try or catch, zero or one times.  It takes a function as its argument, containing the code to execute regardless of the outcome of the try or any catches (finally block).  Nothing can be chained to the finally.
 
 
 Notes
 =====
 
 * as per normal try/catch behaviour, the most specific error to be caught must appear first.
-
-Fluent Chaining
-===============
-
-`c24w.try` _chainable_ `;`
-
-_chainable_ &rarr; _catch_ | _finally_ | ε
-
-_catch_ &rarr; `.catch( [ Object error, ] Function catchCallback )` _chainable_
-
-_finally_ &rarr; `.finally( Function finallyCallback )`

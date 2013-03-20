@@ -15,16 +15,11 @@ _finally_ &rarr; `.finally(...)`
 Definitions
 ===========
 
-__try__
-
-c24w.try ( _tryBlock_ )
+### c24w.try ( _tryBlock_ )
 * _tryBlock_ - function to execute (which may throw errors).
 
 
-
-__catch__
-
-.catch ( _error_, _handleError_ )
+### .catch ( _error_, _handleError_ )
 
 * _error_ (optional) - identifies error to catch.
 
@@ -38,20 +33,14 @@ __catch__
 
 When not defined (ε), the catch is indiscriminate and will catch any error.
 
-* _handleError_ - function to execute if an error is caught, receiving the error as its argument.
+_handleError_ - function to execute if an error is caught, receiving the error as its argument.
 
 Bear in mind any [quirks](./Examples-&-Quirks).
 
 
-
-__finally__
-
-.finally ( _doLast_ )
+### .finally ( _doLast_ )
 
 * _doLast_ - function to execute after all try/catch behaviour.
-
-
-
 
 Notes
 =====

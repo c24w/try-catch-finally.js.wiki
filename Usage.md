@@ -1,17 +1,42 @@
----
-_Regex-ish_ Definition
-======================
+Definitions
+===========
 
-`*` - preceding _token_ can exist zero or more times.
+__try__
 
-`?` - preceding _token_ is optional.
+c24w.try ( _tryBlock_ )
+* _tryBlock_ - function to execute (which may throw errors).
 
-	c24w.try(tryBlock)
-		.catch(error?, catchCallback)*
-		.finally(finallyCallback)?
-	;
 
-_tryBlock_ &rarr; `Function`.
+
+__catch__
+
+.catch ( _error_, _handleError_ )
+
+* _error_ (optional) - identifies error to catch.
+
+	_error_ &rarr; _value_ | _name_ | _constructor_ | ε
+
+	_value_ &rarr; primitive
+
+	_name_ &rarr; string
+
+	_constructor_ &rarr; function
+
+When not defined (ε), the catch is indiscriminate and will catch any error.
+
+* _handleError_ - function to execute if an error is caught, receiving the error as its argument.
+
+Bear in mind any [quirks](./Examples-&-Quirks).
+
+
+
+__finally__
+
+.finally ( _doAfter_ )
+
+* function to execute after all try/catch behaviour, irrespective of any outcomes.
+
+
 
 _error_ (optional)
 * if not defined - catch indiscriminately.
@@ -25,33 +50,6 @@ _error_ (optional)
 `Function` _finallyCallback_ - always executed after the try/catch, irrespective of any handled exceptions.
 
 
-_Grammar-ish_ Definition
-========================
-
-`c24w.try` _chainable_ `;`
-
-_chainable_ &rarr; _catch_ | _finally_ | ε
-
-_catch_ &rarr; `.catch( [ Object error, ] Function catchCallback )` _chainable_
-
-_finally_ &rarr; `.finally( Function finallyCallback )`
-
-
-_Plain Engl-ish_ Definition
-============================
-
-**try**
-
-`c24w.try` takes a function as its argument, containing the code to execute which may throw errors (the try block).  This argument function receives no arguments when called.
-
-**catch**
-
-`.catch` can be fluently chained to the try, zero or more times, taking one or two arguments:
-* first argument (optional) - value (object), name (string) or constructor (function), identifying the error to catch; and/or
-* second argument - a callback function which receives the caught error as its argument, only executed if the first argument:
- * is defined and corresponds to the error; or
- * is not defined
-(bearing in mind any [quirks](./Examples-&-Quirks)).
 
 **finally**
 
@@ -62,3 +60,14 @@ Notes
 =====
 
 * as per normal try/catch behaviour, the most specific error to be caught must appear first.
+
+Fluent Chaining
+===============
+
+`c24w.try` _chainable_ `;`
+
+_chainable_ &rarr; _catch_ | _finally_ | ε
+
+_catch_ &rarr; `.catch( [ Object error, ] Function catchCallback )` _chainable_
+
+_finally_ &rarr; `.finally( Function finallyCallback )`

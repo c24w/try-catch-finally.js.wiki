@@ -2,8 +2,8 @@
 Fluent Chaining
 ===============
 
-* `monospaced` text represents actual or pseudo code
 * _italicised_ text references a rule
+* `monospaced` text represents actual or pseudo code
 * &#949; is the terminal symbol (empty string)
 
 | Grammatically                                        | Visually

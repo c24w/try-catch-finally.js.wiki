@@ -2,14 +2,13 @@
 Fluent Chaining
 ===============
 
-`c24w.try(...)` _chainable_ `;`
+* `monospaced` text represents actual code
+* __italicised__ text represents a definition or a placeholder to a definition
+* &#949; represents the empty string, i.e. terminates the chain
 
-_chainable_ &rarr; _catch_ | _finally_ | ε
-
-_catch_ &rarr; `.catch(...)` _chainable_
-
-_finally_ &rarr; `.finally(...)`
-
+| Grammatically                                        | Visually
+|:-----------------------------------------------------|:-----------------------------|
+| <p>`c24w.try(`...`)` _chainable_ `;`</p><p>_chainable_ &rarr; _catch_ &#124; _finally_ &#124; &#949;</p><p>_catch_ &rarr; `.catch(`...`)` _chainable_</p><p>_finally_ &rarr; `.finally(`...`)`</p>|`c24w.try(` ... `)`<br>`.catch(` ... `)` &larr; optional and can be used any number of times<br>`.catch(` ... `)` &larr; like this<br>`.catch(` ... `)` &larr; and this<br>`.finally(` ... `);`  &larr; optional and can only be at the end of the chain |
 
 
 Definitions
@@ -23,7 +22,7 @@ Definitions
 
 * _error_ (optional) - identifies error to catch.
 
-	_error_ &rarr; _value_ | _name_ | _constructor_ | ε
+	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 
 	_value_ &rarr; primitive
 

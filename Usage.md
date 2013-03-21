@@ -3,11 +3,12 @@ Fluent Chaining
 ===============
 
 * _italicised_ text references a rule
-* `monospaced` text represents actual or pseudo code
+	* rule definition: _identifier_ &rarr; options | delimited | with | pipes
+* `monospaced` text represents a code placeholder
 * &#949; is the terminal symbol (empty string)
 
-| Grammatically                                        | Visually
-|:-----------------------------------------------------|:-----------------------------|
+| Grammatically | Visually |
+|:--------------|:---------|
 | <p>_start_ &rarr; `c24w.try(`...`)` _chainable_ `;`</p><p>_chainable_ &rarr; _catch_ &#124; _finally_ &#124; &#949;</p><p>_catch_ &rarr; `.catch(`...`)` _chainable_</p><p>_finally_ &rarr; `.finally(`...`)`</p>|`c24w.try(` ... `)` &larr; start with this<br>`.catch(` ... `)` &larr; chain zero or more of these<br>`.catch(` ... `)` &larr; like this<br>`.catch(` ... `)` &larr; and this<br>`.finally(` ... `)`&larr; optionally end the chain with this<br>`;` &larr; semicolon |
 
 
@@ -22,13 +23,14 @@ Definitions
 
 * _error_ (optional) - identifies error to catch.
 
-	* _italicised_ text references a  rule
-	* `monospaced` text represents actual or pseudo code
+	* _italicised_ text references a rule
+		* rule definition: _identifier_ &rarr; options | delimited | with | pipes
+	* `monospaced` text represents a code placeholder
 	* &#949; is the terminal symbol (empty string)
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 
-	_value_ &rarr; `undefined` / `null` / `String` / `Number` / `Boolean`
+	_value_ &rarr; _`primitive type`_
 
 	_name_ &rarr; string
 

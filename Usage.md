@@ -2,15 +2,13 @@
 Fluent Chaining
 ===============
 
-_rule_ &rarr;
-
 * `monospaced` text represents actual or pseudo code
-* _italicised_ text represents a rule identifier
-* &#949; represents the empty string, i.e. terminates the chain
+* _italicised_ text references a rule
+* &#949; is the terminal symbol (empty string)
 
 | Grammatically                                        | Visually
 |:-----------------------------------------------------|:-----------------------------|
-| <p>_start_ &rarr; `c24w.try(`...`)` _chainable_ `;`</p><p>_chainable_ &rarr; _catch_ &#124; _finally_ &#124; &#949;</p><p>_catch_ &rarr; `.catch(`...`)` _chainable_</p><p>_finally_ &rarr; `.finally(`...`)`</p>|`c24w.try(` ... `)`<br>`.catch(` ... `)` &larr; optional and can be used any number of times<br>`.catch(` ... `)` &larr; like this<br>`.catch(` ... `)` &larr; and this<br>`.finally(` ... `);`  &larr; optional and can only be at the end of the chain |
+| <p>_start_ &rarr; `c24w.try(`...`)` _chainable_ `;`</p><p>_chainable_ &rarr; _catch_ &#124; _finally_ &#124; &#949;</p><p>_catch_ &rarr; `.catch(`...`)` _chainable_</p><p>_finally_ &rarr; `.finally(`...`)`</p>|`c24w.try(` ... `)` &larr; start with this<br>`.catch(` ... `)` &larr; chain zero or more of these<br>`.catch(` ... `)` &larr; like this<br>`.catch(` ... `)` &larr; and this<br>`.finally(` ... `);`  &larr; optionally use this the end of the chain |
 
 
 Definitions

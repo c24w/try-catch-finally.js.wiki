@@ -30,15 +30,23 @@ Definitions
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 
-	_value_ &rarr; _`primitive type`_
+	_value_ &rarr; `undefined` | `null` | <em>`String`</em> | <em>`Number`</em> | <em>`Boolean`</em>
 
-	_name_ &rarr; string
+	_name_ &rarr; _`String`_
 
-	_constructor_ &rarr; function
+	_constructor_ &rarr; <em>`Function`</em>
 
-	When not defined (ε), the catch is indiscriminate and will catch any error.
+	__Note:__
+	* when _error_ is not defined (&#949;), the catch is indiscriminate and will catch any error.
+	* ambiguity between:
+		* _value_ &rarr; <em>`String`</em>
+		* _name_ &rarr; <em>`String`</em>
 
-_handleError_ - function to execute if an error is caught, receiving the error as its argument.
+		(value takes precedence)
+
+<p></p>
+
+* _handleError_ - function to execute if an error is caught, receiving the error as its argument.
 
 Bear in mind any [quirks](./Examples-&-Quirks).
 

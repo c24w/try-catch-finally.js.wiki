@@ -21,7 +21,7 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 
-* _error_ `<Function>`/`<primitive>`/`<String>` (optional) - error to catch.
+* _error_ (optional) `<Function>`/`<primitive>`/`<String>` - error to catch.
 
 	* _italicised_ text references a rule
 		* rule definition: _identifier_ &rarr; options | delimited | with | pipes

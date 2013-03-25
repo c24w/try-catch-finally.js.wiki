@@ -16,12 +16,12 @@ Definitions
 ===========
 
 ### c24w.try ( _tryBlock_ )
-* _tryBlock_ - function to execute (which may throw errors).
+* _tryBlock_ `<Function>` - code which may throw errors.
 
 
 ### .catch ( _error_, _handleError_ )
 
-* _error_ (optional) - identifies error to catch.
+* _error_ `<Function>`/`<primitive>`/`<String>` (optional) - error to catch.
 
 	* _italicised_ text references a rule
 		* rule definition: _identifier_ &rarr; options | delimited | with | pipes
@@ -46,7 +46,7 @@ Definitions
 
 <p></p>
 
-* _handleError_ - function to execute if an error is caught, receiving the error as its argument.
+* _handleError_ `<Function>` - executed if an error is caught, with the error as its argument.
 
 Bear in mind any [quirks](./Examples-&-Quirks).
 

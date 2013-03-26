@@ -4,7 +4,7 @@ Fluent Chaining
 
 * _italicised_ text references a rule
 	* rule definition: _identifier_ &rarr; options | delimited | with | pipes
-* `monospaced` text represents a code placeholder
+* `monospaced` text represents code, pseudo-code or a JavaScript type.
 * &#949; is the terminal symbol (empty string)
 
 | Grammatically | Visually |

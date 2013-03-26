@@ -8,6 +8,10 @@ Some descriptions use a [grammar-like syntax][], where:
 * pipes delimit terminals and non-terminals to denote choice
 * &#949; is the terminal symbol (empty string)
 
+Also:
+* arguments and their type are defined as:
+	* _identifier_ `<Type>` - description
+
 Fluent Chaining
 ===============
 

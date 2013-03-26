@@ -1,11 +1,13 @@
----
-Fluent Chaining
-===============
+__Style/Formatting Conventions__
 
 * _italicised_ text references a rule
 	* rule definition: _identifier_ &rarr; options | delimited | with | pipes
 * `monospaced` text represents code, pseudo-code or a JavaScript type.
 * &#949; is the terminal symbol (empty string)
+
+
+Fluent Chaining
+===============
 
 | Grammatically | Visually |
 |:--------------|:---------|
@@ -22,11 +24,6 @@ Definitions
 ### .catch ( _error_, _handleError_ )
 
 * _error_ (optional) `<Function>`/`<primitive>`/`<String>` - error to catch.
-
-	* _italicised_ text references a rule
-		* rule definition: _identifier_ &rarr; options | delimited | with | pipes
-	* `monospaced` text represents a code placeholder
-	* &#949; is the terminal symbol (empty string)
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 

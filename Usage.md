@@ -10,7 +10,7 @@ Some descriptions use a [grammar-like syntax][], where:
 
 Also:
 * an argument and its type is defined using:
-	* _identifier_ `<Type>` - [ _optional_ flag ] description
+	* _**identifier**_ `<Type>` - [ _optional_ flag ] description
 
 Fluent Chaining
 ===============

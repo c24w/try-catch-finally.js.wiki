@@ -10,7 +10,7 @@ Some descriptions use a [grammar-like syntax][], where:
 
 Also:
 * an argument and its type is defined using:
-	* _identifier_ `<Type>` - description
+	* _identifier_ `<Type>` - [optional flag] description
 
 Fluent Chaining
 ===============
@@ -29,7 +29,7 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 
-* _error_ (optional) `<Function>`/`<primitive>`/`<String>` - error to catch.
+* _error_ `<Function>`/`<primitive>`/`<String>` - [optional] error to catch.
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 

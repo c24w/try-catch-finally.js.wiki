@@ -1,4 +1,4 @@
-__Style/Formatting Conventions__
+__Conventions__
 
 * _italicised_ text references a rule
 	* rule definition: _identifier_ &rarr; options | delimited | with | pipes

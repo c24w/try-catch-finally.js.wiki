@@ -1,10 +1,11 @@
 __Conventions__
 
-* _italicised_ text references a rule
-	* rule definition: _identifier_ &rarr; options | delimited | with | pipes
-* `monospaced` text represents code, pseudo-code or a JavaScript type.
-* &#949; is the terminal symbol (empty string)
+Some descriptions use a [grammar-like syntax][], where:
 
+* _italicised_ text references a non-terminal symbol
+* `monospaced` text represents terminal sections of code
+* pipes delimit terminals and non-terminals to denote choice
+* &#949; is the terminal symbol (empty string)
 
 Fluent Chaining
 ===============
@@ -56,3 +57,5 @@ Notes
 =====
 
 * as per normal try/catch behaviour, the most specific error to be caught must appear first.
+
+[grammar-like syntax]: http://en.wikipedia.org/wiki/Production_(computer_science)#Grammar_generation

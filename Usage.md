@@ -24,12 +24,12 @@ Definitions
 ===========
 
 ### c24w.try ( _tryBlock_ )
-* _tryBlock_ `<Function>` - code which may throw errors.
+* _**tryBlock**_ `<Function>` - code which may throw errors.
 
 
 ### .catch ( _error_, _handleError_ )
 
-* _error_ `<Function>`/`<primitive>`/`<String>` - _optional_ error to catch.
+* _**error**_ `<Function>`/`<primitive>`/`<String>` - _optional_ error to catch.
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 
@@ -49,14 +49,14 @@ Definitions
 
 <p></p>
 
-* _handleError_ `<Function>` - executed if an error is caught, with the error as its argument.
+* _**handleError**_ `<Function>` - executed if an error is caught, with the error as its argument.
 
 Bear in mind any [quirks](./Examples-&-Quirks).
 
 
 ### .finally ( _doLast_ )
 
-* _doLast_ - function to execute after all try/catch behaviour.
+* _**doLast**_ - function to execute after all try/catch behaviour.
 
 Notes
 =====

@@ -4,7 +4,7 @@ Some descriptions use a [grammar-like syntax][], where:
 
 * _italicised_ text represents a non-terminal symbol
 * `monospaced` text represents terminal sections of code
-	* with ellipsis as placeholders for further code
+	* with ellipsis placeholders for clarity
 * pipes delimit terminals and non-terminals to denote choice
 * &#949; is the terminal symbol (empty string)
 

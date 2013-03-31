@@ -39,7 +39,7 @@ Definitions
 
 	_constructor_ &rarr; <em>`Function`</em>
 
-	__Note:__
+	Note:
 	* when _error_ is not defined (&#949;), the catch is indiscriminate and will catch any error.
 	* ambiguity between:
 		* _value_ &rarr; <em>`String`</em>

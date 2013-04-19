@@ -1,5 +1,6 @@
+---
 All errors are consumed
------------------------
+=======================
 
 Due to the implementation, any thrown error is consumed.  If no catches are defined or correspond to the thrown error, the error will remain silently consumed, unless a _finally_ is used, causing it to be re-thrown and uncaught.
 

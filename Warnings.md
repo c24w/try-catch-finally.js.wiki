@@ -26,6 +26,8 @@ Examples
 Catch by constructor name
 =========================
 
+[REVIEW THIS - Object.prototype.toString.call(new TypeError()) -> 'Error'!]
+
 Unlike catching by constructor function, catching by constructor name doesn't honour inheritance.
 
 For example:

@@ -22,14 +22,13 @@ Definitions
 * _**tryBlock**_ `<Function>` - code which may throw errors.
 
 ### .catch ( _error_, _handleError_ )
-* _**error**_ (optional)
-	* [`<primitive>`]("javascript:;" "undefined | null | String | Number | Boolean") - exact value
+* _**error**_ (optional) - what to catch:
+	* [`<primitive>`][primitive] - exact value
 	* `<String>` - type by name
 	* `<Function>` - type by constructor function
-	* _not defined_ - type by constructor function
+	* _not defined_ - any error 
 
 	Note:
-	* when _error_ is not defined, the catch is indiscriminate and will catch any error.
 	* ambiguity between catching:
 		* the value 'String'; and
 		* the type 'String' by name.
@@ -53,3 +52,4 @@ Notes
 * as per normal try/catch behaviour, the most specific error to be caught must appear first.
 
 [grammar-like syntax]: http://en.wikipedia.org/wiki/Production_(computer_science)#Grammar_generation
+[primitive]: "javascript:;" "undefined | null | String | Number | Boolean"

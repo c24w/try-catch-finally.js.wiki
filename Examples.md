@@ -9,13 +9,13 @@ Catching explicitly
 -------------------
 
 	_try(function () {
-		throw new Error('error message');
-	})
-	.catch(String, function (e) {
-		console.log('Caught String: ' + e);
+		throw 'My error';
 	})
 	.catch(Error, function (e) {
 		console.log('Caught Error: ' + e);
+	})
+	.catch(String, function (e) {
+		console.log('Caught String: ' + e);
 	})
 	.catch(function (e) {
 		console.log('Caught other: ' + e);
@@ -28,7 +28,7 @@ Catching implicitly
 -------------------
 
 	_try(function () {
-		throw new Error('error message');
+		throw new Error('My error');
 	})
 	.catch(Number, function (e) {
 		console.log('Caught Number: ' + e);
@@ -41,46 +41,6 @@ Catching implicitly
 	})
 	.finally(function () {
 		console.log('Error was caught implicitly');
-	});
-
-Quirks
-======
-
-Throwing / catching primitives
-------------------------------
-
-### Literally declared primitives
-
-Note: catching Object _doesn't_ catch the String.
-
-	c24w.try(function () {
-		throw 'a string error';
-	})
-	.catch(Object, function (e) {
-		console.log('Caught Object: ' + e);
-	})
-	.catch(String, function (e) {
-		console.log('Caught String: ' + e);
-	})
-	.finally(function () {
-		console.log('Literal String was caught by String catch');
-	});
-
-### Constructed primitives
-
-Note: catching Object _does_ catch the String.
-
-	_try(function () {
-		throw new String('a string error');
-	})
-	.catch(Object, function (e) {
-		console.log('Caught Object: ' + e);
-	})
-	.catch(String, function (e) {
-		console.log('Caught String: ' + e);
-	})
-	.finally(function () {
-		console.log('Constructed String was caught by Object catch');
 	});
 
 All errors are consumed

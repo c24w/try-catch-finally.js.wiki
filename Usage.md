@@ -35,7 +35,7 @@ Definitions
 
 	_value_ &rarr; `undefined` | `null` | `String` | `Number` | `Boolean`
 
-	_name_ &rarr; _`String`_
+	_name_ &rarr; `String`
 
 	_constructor_ &rarr; `Function`
 

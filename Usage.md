@@ -22,18 +22,11 @@ Definitions
 * _**tryBlock**_ `<Function>` - code which may throw errors.
 
 ### .catch ( _error_, _handleError_ )
-* _**error**_ (optional) - what to catch:
+* _**error**_ (optional) - what to catch, in order of precedence:
+	* _not defined_ - any error 
 	* [`<primitive>`][primitive] - exact value
 	* `<String>` - type by name
 	* `<Function>` - type by constructor function
-	* _not defined_ - any error 
-
-	Note:
-	* ambiguity between catching:
-		* the value 'String'; and
-		* the type 'String' by name.
-
-		(value takes precedence)
 
 <p></p>
 

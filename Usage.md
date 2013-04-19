@@ -23,14 +23,13 @@ Definitions
 
 
 ### .catch ( _error_, _handleError_ )
-
-* _**error**_ (optional) - specific error or type of error to catch (in order of precedence):
+* _**error**_
 	* `<primitive>` - exact Object value
 	* `<String>` - Object type by name
 	* `<Function>` - Object type by constructor function
 
 	Note:
-	* when _error_ is not defined (&#949;), the catch is indiscriminate and will catch any error.
+	* when _error_ is not defined, the catch is indiscriminate and will catch any error.
 	* ambiguity between catching:
 		* the value 'String'; and
 		* the type 'String' by name.

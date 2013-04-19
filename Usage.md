@@ -5,7 +5,7 @@ Some descriptions use a [grammar-like syntax][], where:
 * _italicised_ text represents a non-terminal symbol
 * `monospaced` text represents code
 * pipes denote choice
-* &#949; is the terminal symbol (empty string)
+* &#949; is the empty string terminal symbol
 
 Also:
 * an argument and its type are defined using:

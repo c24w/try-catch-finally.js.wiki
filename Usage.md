@@ -24,14 +24,9 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 
-* _**error**_ - _optional_ error to catch.
-
-	Ways to catch (in order of precedence):
-
-	* `<primitive>` - Exact Object value
-
+* _**error**_ (optional):
+	* `<primitive>` - exact Object value
 	* `<String>` - Object type by name
-
 	* `<Function>` - Object type by constructor function
 
 	Note:

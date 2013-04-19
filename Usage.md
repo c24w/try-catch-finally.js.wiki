@@ -28,7 +28,7 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 
-* _**error**_ `<Function>`/`<primitive>`/`<String>` - _optional_ error to catch.
+* _**error**_ `Function`|`primitive` - _optional_ error to catch.
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 

@@ -23,10 +23,11 @@ Definitions
 
 
 ### .catch ( _error_, _handleError_ )
-* _**error**_
-	* `<primitive>` - exact value
+* _**error**_ (optional)
+	* [`<primitive>`]("javascript:;" "undefined | null | String | Number | Boolean") - exact value
 	* `<String>` - type by name
 	* `<Function>` - type by constructor function
+	* _not defined_ - type by constructor function
 
 	Note:
 	* when _error_ is not defined, the catch is indiscriminate and will catch any error.
@@ -38,7 +39,7 @@ Definitions
 
 <p></p>
 
-* _**handleError**_ `<Function>` - executed if an error is caught, with the error as its argument.
+* _**handleError**_ `<Function>` - executed if a corresponding error is caught, with the error as its argument.
 
 Bear in mind any [quirks](./Examples-&-Quirks).
 

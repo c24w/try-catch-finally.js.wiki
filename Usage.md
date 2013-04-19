@@ -45,7 +45,7 @@ Bear in mind any [quirks](./Examples-&-Quirks).
 
 ### .finally ( _doLast_ )
 
-* _**doLast**_ `<Function`> - executed after all try/catch behaviour, with no arguments.
+* _**doLast**_ `<Function>` - executed after all try/catch behaviour, with no arguments.
 
 Notes
 =====

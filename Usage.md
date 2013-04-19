@@ -28,7 +28,7 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 
-* _**error**_ `<Function>`|`<primitive>` - _optional_ error to catch.
+* _**error**_ `<primitive>`|`<String>`|`<Function>` - _optional_ error to catch.
 
 	Ways to catch (in order of precedence):
 

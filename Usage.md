@@ -33,17 +33,17 @@ Definitions
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 
-	_value_ &rarr; `undefined` | `null` | <em>`String`</em> | <em>`Number`</em> | <em>`Boolean`</em>
+	_value_ &rarr; `undefined` | `null` | `String` | `Number` | `Boolean`
 
 	_name_ &rarr; _`String`_
 
-	_constructor_ &rarr; <em>`Function`</em>
+	_constructor_ &rarr; `Function`
 
 	Note:
 	* when _error_ is not defined (&#949;), the catch is indiscriminate and will catch any error.
 	* ambiguity between:
-		* _value_ &rarr; <em>`String`</em>
-		* _name_ &rarr; <em>`String`</em>
+		* _value_ &rarr; `String`
+		* _name_ &rarr; `String`
 
 		(value takes precedence)
 

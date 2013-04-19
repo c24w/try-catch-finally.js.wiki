@@ -28,11 +28,11 @@ Definitions
 
 	Ways to catch (in order of precedence):
 
-	* `primitive` - Exact Object value
+	* `<primitive>` - Exact Object value
 
-	* `String` - Object type by name
+	* `<String>` - Object type by name
 
-	* `Function` - Object type by constructor function
+	* `<Function>` - Object type by constructor function
 
 	Note:
 	* when _error_ is not defined (&#949;), the catch is indiscriminate and will catch any error.

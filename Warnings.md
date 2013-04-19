@@ -1,10 +1,52 @@
 ---
+
+Catching precedence
+===================
+
+Error will be caught by:
+* value; then
+* constructor name; then
+* constructor function.
+
+Examples where error is caught by value:
+
+	_try(function () {
+		throw 'String';
+	})
+	.catch('String', function (e) {});
+
+	_try(function () {
+		throw Object;
+	})
+	.catch(Object, function (e) {});
+
+Examples
+
+
+Catch by constructor name
+=========================
+
+Unlike catching by constructor function, catching by constructor name doesn't honour inheritance.
+
+For example:
+
+	_try(function () {
+		throw TypeError('My error');
+	})
+	.catch('Error', function (e) {
+		console.log('Inheritance not honoured and this never outputs');
+	})
+	.catch(Error, function (e) {
+		console.log('Inheritance honoured - caught: ' + e);
+	});
+
+
 All errors are consumed
 =======================
 
-Due to the implementation, any thrown error is consumed.  If no catches are defined or correspond to the thrown error, the error will remain silently consumed, unless a _finally_ is used, causing it to be re-thrown and uncaught.
+Any thrown error is consumed.  If no catches are defined or correspond to the thrown error, the error will remain silently consumed, unless a _finally_ is used, causing it to be re-thrown.
 
-In the following code, the Error is silently consumed and not re-thrown.
+Example where the Error is silently consumed and not re-thrown:
 
 	_try(function () {
 		throw new Error('error message');
@@ -13,7 +55,7 @@ In the following code, the Error is silently consumed and not re-thrown.
 		console.log('Caught String: ' + e);
 	});
 
-Whereas in the following code, the Error is re-thrown and remains uncaught.
+Example where the Error is re-thrown and remains uncaught:
 
 	_try(function () {
 		throw new Error('error message');

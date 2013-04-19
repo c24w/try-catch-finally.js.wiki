@@ -9,7 +9,7 @@ Some descriptions use a [grammar-like syntax][], where:
 * &#949; is the terminal symbol (empty string)
 
 Also:
-* an argument and its type is defined using:
+* an argument and its type are defined using:
 	* _**identifier**_ `<Type>` - [ _optional_ flag ] description
 
 Fluent Chaining

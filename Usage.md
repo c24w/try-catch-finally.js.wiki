@@ -28,15 +28,15 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 
-* _**error**_ `Function`|`primitive` - _optional_ error to catch.
+* _**error**_ `<Function>`|`<primitive>` - _optional_ error to catch.
 
-	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
+	Possible ways to catch (in order of precedence):
 
-	_value_ &rarr; `undefined` | `null` | `String` | `Number` | `Boolean`
+	* _`primitive`_ - Exact Object value
 
-	_name_ &rarr; `String`
+	* _`String`_ - Object type by name
 
-	_constructor_ &rarr; `Function`
+	* `Function` - Object type by constructor function
 
 	Note:
 	* when _error_ is not defined (&#949;), the catch is indiscriminate and will catch any error.

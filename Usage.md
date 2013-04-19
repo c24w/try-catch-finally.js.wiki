@@ -21,7 +21,6 @@ Definitions
 ### c24w.try ( _tryBlock_ )
 * _**tryBlock**_ `<Function>` - code which may throw errors.
 
-
 ### .catch ( _error_, _handleError_ )
 * _**error**_ (optional)
 	* [`<primitive>`]("javascript:;" "undefined | null | String | Number | Boolean") - exact value

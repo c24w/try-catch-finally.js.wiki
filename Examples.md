@@ -1,6 +1,6 @@
 *Setup*
 
-	require(['try-catch-finally'], function (_try) { /* access _try */ } );
+	require(['try-catch-finally'], function (_try) { /* examples go here */ } );
 
 Catching explicitly
 ==================

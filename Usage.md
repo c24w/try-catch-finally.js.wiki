@@ -3,8 +3,7 @@ __Conventions__
 Some descriptions use a [grammar-like syntax][], where:
 
 * _italicised_ text represents a non-terminal symbol
-* `monospaced` text represents terminal sections of code
-	* with ellipsis for conciseness
+* `monospaced` text represents code
 * pipes denote choice
 * &#949; is the terminal symbol (empty string)
 

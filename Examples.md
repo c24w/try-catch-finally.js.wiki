@@ -2,11 +2,8 @@
 
 	require(['try-catch-finally'], function (_try) { /* access _try */ } );
 
-Normal behaviour
-================
-
 Catching explicitly
--------------------
+==================
 
 	_try(function () {
 		throw 'My error';
@@ -25,7 +22,7 @@ Catching explicitly
 	});
 
 Catching implicitly
--------------------
+===================
 
 	_try(function () {
 		throw new Error('My error');

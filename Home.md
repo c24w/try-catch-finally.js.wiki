@@ -1,9 +1,9 @@
 ## &#9658; [Usage][]
 
-## &#9658; [Examples & Quirks][]
+## &#9658; [Examples][]
 
 ### &#9658; [Definitions][]
 
 [Usage]: ./wiki/Usage
-[Examples & Quirks]: ./wiki/Examples-&-Quirks
+[Examples]: ./wiki/Examples
 [Definitions]: ./wiki/Definitions

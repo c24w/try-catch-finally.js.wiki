@@ -7,6 +7,10 @@ Some descriptions use a [grammar-like syntax][], where:
 * pipes denote choice
 * &#949; is the empty string terminal symbol
 
+Also:
+* an argument and its type are defined using:
+	* _**identifier**_ `<Type>` - [ _optional_ flag ] description
+
 Fluent Chaining
 ===============
 
@@ -24,7 +28,7 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 
-* _**error**_ - _optional_ error to catch.
+* _**error**_ `Function`|`primitive` - _optional_ error to catch.
 
 	_error_ &rarr; _value_ | _name_ | _constructor_ | &#949;
 

@@ -30,19 +30,19 @@ Definitions
 
 * _**error**_ `<Function>`|`<primitive>` - _optional_ error to catch.
 
-	Possible ways to catch (in order of precedence):
+	Ways to catch (in order of precedence):
 
-	* _`primitive`_ - Exact Object value
+	* `primitive` - Exact Object value
 
-	* _`String`_ - Object type by name
+	* `String` - Object type by name
 
 	* `Function` - Object type by constructor function
 
 	Note:
 	* when _error_ is not defined (&#949;), the catch is indiscriminate and will catch any error.
-	* ambiguity between:
-		* _value_ &rarr; `String`
-		* _name_ &rarr; `String`
+	* ambiguity between catching:
+		* the value 'String'; and
+		* the type 'String' by name.
 
 		(value takes precedence)
 

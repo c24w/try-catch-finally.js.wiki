@@ -24,9 +24,9 @@ Definitions
 
 ### .catch ( _error_, _handleError_ )
 * _**error**_
-	* `<primitive>` - exact Object value
-	* `<String>` - Object type by name
-	* `<Function>` - Object type by constructor function
+	* `<primitive>` - exact value
+	* `<String>` - type by name
+	* `<Function>` - type by constructor function
 
 	Note:
 	* when _error_ is not defined, the catch is indiscriminate and will catch any error.

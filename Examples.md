@@ -1,6 +1,12 @@
 *Setup*
 
+AMD:
+
 	require(['try-catch-finally'], function (_try) { /* examples go here */ } );
+
+Namespaced:
+
+	var _try = c24w.try; // where c24w is a property of the global object
 
 Catching explicitly
 ==================

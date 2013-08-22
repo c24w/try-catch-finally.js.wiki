@@ -1,14 +1,14 @@
-__Conventions__
+Fluent Chaining
+===============
 
-Some descriptions use a [grammar-like syntax][], where:
-
+__Conventions:__
 * _italicised_ text represents a non-terminal symbol
 * `monospaced` text represents code
 * pipes denote choice
+* ellipsis represents code which has been omitted for clarity
 * &#949; is the empty string terminal symbol
 
-Fluent Chaining
-===============
+([More info][])
 
 | Grammatically | Visually |
 |:--------------|:---------|
@@ -44,5 +44,5 @@ Notes
 
 * as per normal try/catch behaviour, the most specific error to be caught must appear first.
 
-[grammar-like syntax]: http://en.wikipedia.org/wiki/Production_(computer_science)#Grammar_generation
 [primitive]: "javascript:;" "undefined | null | String | Number | Boolean"
+[More info]: http://en.wikipedia.org/wiki/Production_(computer_science)#Grammar_generation

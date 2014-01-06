@@ -1,11 +1,11 @@
 Chaining
 --------
 
-`c24w.try(` ... `)` &larr; start with this<br>
-`.catch(` ... `)` &larr; chain zero or more of these<br>
-`.catch(` ... `)` &larr; like this<br>
-`.catch(` ... `)` &larr; and this<br>
-`.finally(` ... `)` &larr; optionally end the chain with this<br>
+`c24w.try(…)` &larr; start with this<br>
+`.catch(…)` &larr; chain zero or more of these<br>
+`.catch(…)` &larr; like this<br>
+`.catch(…)` &larr; and this<br>
+`.finally(…)` &larr; optionally end the chain with this<br>
 
 
 Definitions

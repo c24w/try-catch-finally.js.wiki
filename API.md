@@ -1,6 +1,3 @@
-API
-===
-
 Chaining
 --------
 `c24w.try(` ... `)` &larr; start with this<br>

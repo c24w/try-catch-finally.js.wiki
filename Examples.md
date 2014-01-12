@@ -1,17 +1,7 @@
-*Setup*
-
-AMD:
-
-	require(['try-catch-finally'], function (_try) { /* examples go here */ } );
-
-Namespaced:
-
-	var _try = c24w.try; // where c24w is a property of the global object
-
 Catching explicitly
 ==================
 
-	_try(function () {
+	try(function () {
 		throw 'My error';
 	})
 	.catch(Error, function (e) {
@@ -30,7 +20,7 @@ Catching explicitly
 Catching implicitly
 ===================
 
-	_try(function () {
+	try(function () {
 		throw new Error('My error');
 	})
 	.catch(Number, function (e) {

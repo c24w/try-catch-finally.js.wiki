@@ -1,6 +1,7 @@
 http://stackoverflow.com/questions/1433558/handling-specific-errors-in-javascript-think-exceptions/14385064#14385064
 
 	// multiCatch = true/false to decide whether errorHandled is set or not - false by default
+	// however, don't apply to generic catch(function () {})
 	// e.g. try(fnThrowsError).catch(Object).catch(Error).catch(String) - first two catches would be entered
 	// useful feature?
 	

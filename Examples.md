@@ -1,7 +1,7 @@
 ---
 
 Catching explicitly
-==================
+-------------------
 
 	try(function () {
 		throw 'My error';
@@ -20,7 +20,7 @@ Catching explicitly
 	});
 
 Catching implicitly
-===================
+-------------------
 
 	try(function () {
 		throw new Error('My error');

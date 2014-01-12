@@ -1,3 +1,5 @@
+---
+
 try ( _tryBlock_ )
 ------------------
 * _**tryBlock**_ - `<Function>` which may throw errors.

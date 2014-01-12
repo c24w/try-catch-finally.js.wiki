@@ -10,7 +10,7 @@ Error will be caught by:
 
 Examples where error is caught by value:
 
-	_try(function () {
+	try(function () {
 		throw 'String';
 	})
 	.catch('String', function (e) {});
@@ -32,7 +32,7 @@ Unlike catching by constructor function, catching by constructor name doesn't ho
 
 For example:
 
-	_try(function () {
+	try(function () {
 		throw TypeError('My error');
 	})
 	.catch('Error', function (e) {
@@ -50,7 +50,7 @@ Any thrown error is consumed.  If no catches are defined or correspond to the th
 
 Example where the Error is silently consumed and not re-thrown:
 
-	_try(function () {
+	try(function () {
 		throw new Error('error message');
 	})
 	.catch(String, function (e) {
@@ -59,7 +59,7 @@ Example where the Error is silently consumed and not re-thrown:
 
 Example where the Error is re-thrown and remains uncaught:
 
-	_try(function () {
+	try(function () {
 		throw new Error('error message');
 	})
 	.catch(String, function (e) {

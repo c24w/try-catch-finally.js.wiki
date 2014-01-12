@@ -23,7 +23,5 @@ Bear in mind any [quirks](./Examples-&-Quirks).
 Notes
 =====
 
-* as per normal try/catch behaviour, the most specific error to be caught must appear first.
-
 [primitive]: "javascript:;" "undefined | null | String | Number | Boolean"
 [More info]: http://en.wikipedia.org/wiki/Production_(computer_science)#Grammar_generation

@@ -1,7 +1,7 @@
 Chaining
 --------
 
-`c24w.try(…)` &larr; start with this<br>
+`try(…)` &larr; start with this<br>
 `.catch(…)` &larr; chain zero or more of these<br>
 `.catch(…)` &larr; like this<br>
 `.catch(…)` &larr; and this<br>
@@ -11,7 +11,7 @@ Chaining
 Definitions
 -----------
 
-### c24w.try ( _tryBlock_ )
+### try ( _tryBlock_ )
 * _**tryBlock**_ `<Function>` - code which may throw errors.
 
 ### .catch ( _error_, _handleError_ )

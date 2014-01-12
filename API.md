@@ -1,36 +1,24 @@
-Chaining
---------
-
-`try(…)` &larr; start with this<br>
-`.catch(…)` &larr; chain zero or more of these<br>
-`.catch(…)` &larr; like this<br>
-`.catch(…)` &larr; and this<br>
-`.finally(…)` &larr; optionally end the chain with this<br>
+try ( _tryBlock_ )
+------------------
+* _**tryBlock**_ - `<Function>` which may throw errors.
 
 
-Definitions
------------
+.catch ( [ _error_,] _handleError_ )
+------------------------------------
+* _**error**_ - what to catch, in order of precedence:
+	- _not defined_ - any error 
+	- [`<primitive>`][primitive] - exact value
+	- `<String>` - type by name
+	- `<Function>` - type by constructor function
 
-### try ( _tryBlock_ )
-* _**tryBlock**_ `<Function>` - code which may throw errors.
-
-### .catch ( _error_, _handleError_ )
-* _**error**_ (optional) - what to catch, in order of precedence:
-	* _not defined_ - any error 
-	* [`<primitive>`][primitive] - exact value
-	* `<String>` - type by name
-	* `<Function>` - type by constructor function
-
-<p></p>
-
-* _**handleError**_ `<Function>` - executed if a corresponding error is caught, with the error as its argument.
+* _**handleError**_ - `<Function>` executed if a corresponding error is caught, with the error as its argument.
 
 Bear in mind any [quirks](./Examples-&-Quirks).
 
 
-### .finally ( _doLast_ )
-
-* _**doLast**_ `<Function>` - executed after all try/catch behaviour, with no arguments.
+.finally ( _doLast_ )
+---------------------
+* _**doLast**_ - `<Function>` executed after all try/catch behaviour, with no arguments.
 
 Notes
 =====

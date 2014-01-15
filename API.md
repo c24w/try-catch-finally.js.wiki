@@ -5,7 +5,7 @@ try ( _tryBlock_ )
 * _**tryBlock**_ - `<Function>` which may throw errors.
 
 
-.catch ( [ _error_,] _handleError_ )
+.catch ( [ _error_, ] _handleError_ )
 ------------------------------------
 * _**error**_ - what to catch, in order of precedence:
 	- _not defined_ - any error 
@@ -18,7 +18,7 @@ try ( _tryBlock_ )
 Bear in mind any [quirks](./Examples-&-Quirks).
 
 
-.finally ( _doLast_ )
+.finally ( _finallyBlock_ )
 ---------------------
 * _**doLast**_ - `<Function>` executed after all try/catch behaviour, with no arguments.
 

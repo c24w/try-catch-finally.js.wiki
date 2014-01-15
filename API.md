@@ -1,12 +1,13 @@
 ---
 
-try ( _tryBlock_ )
-------------------
+<br/>
+
+### try ( _tryBlock_ )
 * _**tryBlock**_ - `<Function>` which may throw errors.
 
+<br/>
 
-.catch ( [ _error_, ] _handleError_ )
-------------------------------------
+### .catch ( [ _error_, ] _handleError_ )
 * _**error**_ - what to catch, in order of precedence:
 	- _not defined_ - any error 
 	- [`<primitive>`][primitive] - exact value
@@ -17,11 +18,12 @@ try ( _tryBlock_ )
 
 Bear in mind any [quirks](./Examples-&-Quirks).
 
+<br/>
 
-.finally ( _finallyBlock_ )
----------------------
+### .finally ( _finallyBlock_ )
 * _**finallyBlock**_ - `<Function>` executed after all try/catch behaviour, with no arguments.
 
+<br/>
 
 [primitive]: "javascript:;" "undefined | null | String | Number | Boolean"
 [More info]: http://en.wikipedia.org/wiki/Production_(computer_science)#Grammar_generation

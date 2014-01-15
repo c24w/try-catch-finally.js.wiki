@@ -20,7 +20,7 @@ Bear in mind any [quirks](./Examples-&-Quirks).
 
 .finally ( _finallyBlock_ )
 ---------------------
-* _**doLast**_ - `<Function>` executed after all try/catch behaviour, with no arguments.
+* _**finallyBlock**_ - `<Function>` executed after all try/catch behaviour, with no arguments.
 
 
 [primitive]: "javascript:;" "undefined | null | String | Number | Boolean"

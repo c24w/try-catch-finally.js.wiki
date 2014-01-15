@@ -1,8 +1,5 @@
 ---
 
-Set-up
-======
-
 ### Standalone
 
 	<script type="text/javascript" src="try-catch-finally.js"></script>

@@ -22,8 +22,6 @@ Bear in mind any [quirks](./Examples-&-Quirks).
 ---------------------
 * _**doLast**_ - `<Function>` executed after all try/catch behaviour, with no arguments.
 
-Notes
-=====
 
 [primitive]: "javascript:;" "undefined | null | String | Number | Boolean"
 [More info]: http://en.wikipedia.org/wiki/Production_(computer_science)#Grammar_generation

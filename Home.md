@@ -4,6 +4,6 @@
 
 ### &#9658; [Definitions][]
 
-[API]: ./wiki/API
-[Examples]: ./wiki/Examples
-[Definitions]: ./wiki/Definitions
+[API]: ./API
+[Examples]: ./Examples
+[Definitions]: ./Definitions

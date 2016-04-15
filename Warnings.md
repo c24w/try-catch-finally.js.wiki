@@ -10,18 +10,21 @@ Error will be caught by:
 
 Examples where error is caught by value:
 
-	try(function () {
-		throw 'String';
-	})
-	.catch('String', function (e) {});
+``` javascript
+try(function () {
+  throw 'String';
+})
+.catch('String', function (e) {
+  console.log('Caught: ' + e);
+});
 
-	_try(function () {
-		throw Object;
-	})
-	.catch(Object, function (e) {});
-
-Examples
-
+_try(function () {
+  throw Object;
+})
+.catch(Object, function (e) {
+  console.log('Caught: ' + e);
+});
+```
 
 Catch by constructor name
 =========================
@@ -32,39 +35,47 @@ Unlike catching by constructor function, catching by constructor name doesn't ho
 
 For example:
 
-	try(function () {
-		throw TypeError('My error');
-	})
-	.catch('Error', function (e) {
-		console.log('Inheritance not honoured and this never outputs');
-	})
-	.catch(Error, function (e) {
-		console.log('Inheritance honoured - caught: ' + e);
-	});
+``` javascript
+_try(function () {
+  throw TypeError('My error');
+})
+.catch('Error', function (e) {
+  console.log('Caught by constructor name: ' + e);
+})
+.catch(Error, function (e) {
+  console.log('Caught by constructor function: ' + e);
+});
+```
 
+Errors are swallowed
+====================
 
-All errors are consumed
-=======================
+**Any error thrown in the try block is swallowed by this library.**
 
-Any thrown error is consumed.  If no catches are defined or correspond to the thrown error, the error will remain silently consumed, unless a _finally_ is used, causing it to be re-thrown.
+An indiscriminate `catch` ensures all errors are handled:
 
-Example where the Error is silently consumed and not re-thrown:
+``` javascript
+try(function () {
+  throw new Error('kaboom');
+})
+.catch(String, function (e) {
+  // Catch doesn't apply
+})
+.catch(function (e) {
+  // Handle any unhandled error
+});
+```
 
-	try(function () {
-		throw new Error('error message');
-	})
-	.catch(String, function (e) {
-		console.log('Caught String: ' + e);
-	});
+Alternatively, a `finally` block will cause any swallowed error to be re-thrown:
 
-Example where the Error is re-thrown and remains uncaught:
-
-	try(function () {
-		throw new Error('error message');
-	})
-	.catch(String, function (e) {
-		console.log('Caught String: ' + e);
-	})
-	.finally(function () {
-		console.log('Error is thrown; consumed; not caught; re-thrown');
-	});
+``` javascript
+try(function () {
+  throw new Error('kaboom');
+})
+.catch(String, function (e) {
+  // Catch doesn't apply
+})
+.finally(function () {
+  // Error is re-thrown
+});
+```
